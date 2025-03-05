@@ -1,4 +1,4 @@
-> If you're looking to change the default settings of this datapack please go to `data/wither/function/initialize_Storage` and open with a text editing app.
+> If you're looking to change the default settings of this datapack please go to `data/wither/function/initialize_Storage` and open with a text editing app. (if you're using the mod version open the .jar file with a file editor like winrar/7zip and extract and import the file that way)
 
 ![image](https://github.com/user-attachments/assets/a91274c8-3c50-4f19-bd45-d92885a86163)
 
