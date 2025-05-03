@@ -79,15 +79,15 @@ At the start, the Wither behaves similarly to its vanilla form. Firing standard 
 
 # Bedrock
 
-- **Health Pool**  
+## **Health Pool**  
   - **600 HP** (300 hearts)
 
-- **Charged Dash Attack**  
+## **Charged Dash Attack**  
   - Periodically charges at the nearest player at high speed  
   - Deals ~15 hearts of contact damage, destroys blocks in its path, and knocks players back
 
-- **Environmental Effects**  
+## **Environmental Effects**  
   - Sky darkens intermittently until the Wither is defeated
 
-- **Half HP**
+## **Half HP**
   - Wither will move downwards and explode, going into its 2nd and final phase
