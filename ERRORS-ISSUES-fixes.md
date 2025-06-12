@@ -12,6 +12,6 @@ If the fix doesn't work, please feel free to drop an issue on GitHub for me to t
 
 If you're using the datapack version of this pack, make sure you're also using the texture pack found [here](https://modrinth.com/resourcepack/withers-wrath-rp)
 
-If you're using the Mod version, then refer to the [first question](https://github.com/ImHer0/witherswrath/wiki/_new#the-wither-stopped-working-or-not-working-as-intended)
+If you're using the Mod version, then refer to the [first question](https://github.com/ImHer0/witherswrath/wiki/ERRORS-ISSUES-fixes/#the-wither-stopped-working-or-not-working-as-intended)
 
 If you tried this or something else is not right then please do submit a bug report for me to take a look at and try fix.
