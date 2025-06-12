@@ -11,16 +11,16 @@ At the start, the Wither behaves similarly to its vanilla form. Firing standard 
 > This Boss does a LOT of damage, full enchanted diamond armour might still struggle, but that's the minimum recommended.
 
 
-### Phase 1
+### [Phase 1](https://github.com/ImHer0/witherswrath/wiki/Wither-Fights-Explained#phase-1--spawn)
 - Tridents, Bows, Crossbows are all mutually decent.
 - Shield to block homing skulls is also advised; you can alternatively try to hide behind blocks.
 
-### Phase 2
+### [Phase 2](https://github.com/ImHer0/witherswrath/wiki/Wither-Fights-Explained#phase-2--300-hp)
 - Any sword with [Smite](https://minecraft.wiki/w/Smite) will do near double the damage it would with sharpness.
 - Strength pots are always a bonus and nice to have
 - Healing, such as pots and golden apples.
 
-### Phase 3
+### [Phase 3](https://github.com/ImHer0/witherswrath/wiki/Wither-Fights-Explained#phase-3--100-hp-and-below)
 - If you have a Mace, now is your time to shine. Any hit from the knockback of the wither does a ton of damage, at least from my testing in single player.
 
 ---
