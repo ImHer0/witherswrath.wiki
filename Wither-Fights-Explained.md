@@ -6,6 +6,25 @@ At the start, the Wither behaves similarly to its vanilla form. Firing standard 
 
 ---
 
+# Recommended Gear
+
+> This Boss does a LOT of damage, full enchanted diamond armour might still struggle, but that's the minimum recommended.
+
+
+### Phase 1
+- Tridents, Bows, Crossbows are all mutually decent.
+- Shield to block homing skulls is also advised; you can alternatively try to hide behind blocks.
+
+### Phase 2
+- Any sword with [Smite](https://minecraft.wiki/w/Smite) will do near double the damage it would with sharpness.
+- Strength pots are always a bonus and nice to have
+- Healing, such as pots and golden apples.
+
+### Phase 3
+- If you have a Mace, now is your time to shine. Any hit from the knockback of the wither does a ton of damage, at least from my testing in single player.
+
+---
+
 # Wither's Wrath
 
 ## **Phase 1 – Spawn**
@@ -69,6 +88,7 @@ At the start, the Wither behaves similarly to its vanilla form. Firing standard 
 ### **Dash Attack**
 - Frequently performs a **quick burst dash** toward the nearest player.
 - This **dash attack** knocks players into the air but does **no direct damage**.
+> This burst attack allows shoots you up into the sky, you can use this along with a mace to deal high damage
 
 ![image](https://github.com/user-attachments/assets/3509c0ed-bf40-4baa-b21e-8cb0a3cc9f11)
 
@@ -84,10 +104,8 @@ At the start, the Wither behaves similarly to its vanilla form. Firing standard 
 
 ## **Charged Dash Attack**  
   - Periodically charges at the nearest player at high speed  
-  - Deals ~15 hearts of contact damage, destroys blocks in its path, and knocks players back
+  - Deals explosive damage knocking players back, destroys blocks in its path
 
-## **Environmental Effects**  
-  - Sky darkens intermittently until the Wither is defeated
 
 ## **Half HP**
   - Wither will move downwards and explode, going into its 2nd and final phase
