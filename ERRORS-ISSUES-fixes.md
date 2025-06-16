@@ -15,3 +15,7 @@ If you're using the datapack version of this pack, make sure you're also using t
 If you're using the Mod version, then refer to the [first question](https://github.com/ImHer0/witherswrath/wiki/ERRORS-ISSUES-fixes/#the-wither-stopped-working-or-not-working-as-intended)
 
 If you tried this or something else is not right then please do submit a bug report for me to take a look at and try fix.
+
+## Playing in a Modded Environment
+
+This Wither was not designed to be friendly in modded environments; mods that interact with the Wither directly are likely to cause it to break, as well as wither one-shotters. While I haven't fully tested this, I wouldn't be surprised if it breaks the pack. Additionally, other blocks, like a Wither stasis, will not function properly due to the way the Wither forcefully performs actions, such as breaking blocks, etc. If you encounter any issues with other mod compatibility, please fill out a bug report. However, I might not be able to resolve much without completely redoing sections, which would take significantly longer.
