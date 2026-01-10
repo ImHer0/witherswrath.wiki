@@ -15,7 +15,7 @@ This wiki contains all documentation for setting up, configuring, and troublesho
 - [Editing Default Settings](https://github.com/ImHer0/witherswrath/wiki/Editing-Default-settings)  
   Guide to modifying the default values for both Java and Bedrock versions.
 
-- [ERRORS / ISSUES Fixes](https://github.com/ImHer0/witherswrath/wiki/ERRORS-ISSUES-fixes)  
+- [Troubleshooting](https://github.com/ImHer0/witherswrath/wiki/troubleshooting)  
   Solutions to common problems and how to resolve them.
 
 - [Wither Fights Explained](https://github.com/ImHer0/witherswrath/wiki/Wither-Fights-Explained)  
