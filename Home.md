@@ -21,6 +21,9 @@ This wiki contains all documentation for setting up, configuring, and troublesho
 - [Wither Fights Explained](https://github.com/ImHer0/witherswrath/wiki/Wither-Fights-Explained)  
   Breakdown of the multi-phase Wither boss fight and its mechanics.
 
+- [Wither Skeleton Variants](https://github.com/ImHer0/witherswrath/wiki/Wither-Skeleton-Variants)  
+  The six named skeletons the Wither can summon and what each of them does.
+
 ## Contributions and Feedback
 
 If you find an issue or want to suggest improvements, open an [Issue](https://github.com/ImHer0/witherswrath/issues) or submit a [Pull Request](https://github.com/ImHer0/witherswrath/pulls).

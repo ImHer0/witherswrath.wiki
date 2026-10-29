@@ -11,6 +11,7 @@
 * Toggle the **Dashes** when the wither is low hp
 * Toggle **Explosions** when hitting the wither with a melee weapon during the first phase
 * Toggle **Spawns** of wither skeletons every few seconds (fyi when you kill these they damage the wither slightly)
+* Toggle **Multiplayer Scaling**, the Wither gets more effective health for every extra player nearby
 
 ## Animation Toggle
 0 = Default Animations  
